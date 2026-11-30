@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px 0;
+}
+
+.header-content {
+    display: flex;           /* Ставлю логотип и текст в одну линию */
+    align-items: center;     /* Выравниваю по центру и по вертикали */
+    justify-content: center; /* Центрирую по горизонтали */
+    gap: 15px;               /* Расстояние между картинкой и текстом */
+}
+
+.header-content img {
+    height: 55px; /* Высота логотипа */
+    width: auto;  /* А ширина подстроится сама */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Сделала общий контейнер для текста и фото */
+.hero-content {
+    max-width: 1000px;
+    margin: 30px auto; /* Центрируем блок на странице */
+    padding: 20px;
+    display: flex;     /* Текст и картинка в одну линию */
+    align-items: center;
+    gap: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Легкая тень */
+}
+
+.hero-text {
+    flex: 1; /* Текст занимает половину ширины */
+}
+
+.hero-text h1 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.hero-image {
+    flex: 1; /* Картинка занимает половину ширины */
+}
+
+.hero-image img {
+    width: 100%; /* Картинка не вылезет за пределы */
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery {
+    max-width: 1000px;
+    margin: 0 auto 30px auto; /* Центрирую и даю отступ снизу */
+    padding: 0 20px;
+    display: flex; /* Ставим фото в ряд */
+    gap: 20px; /* Расстояние между фото */
+}
+
+.photo-box {
+    flex: 1; /* Каждое фото занимает равную часть */
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Картинка заполнит всю коробку */
+}
+
+.form-container {
+    max-width: 500px; /* Чтобы форма не была слишком широкой */
+    margin: 0 auto 40px auto; /* Центрирую форму */
+    background-color: #f0f7f0;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #c8e6c9;
+}
+
+.form-container h1 {
+    text-align: center;
+    color: #2e7d32;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block; /* Текст над полем ввода */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%; /* Поле на всю ширину формы */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    height: 80px;
+    resize: vertical; /* Можно менять высоту */
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2e7d32; /* Зеленая кнопка */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.form-container button:hover {
+    background-color: #1b5e20; /* Цвет темнеет при наведении */
+}
+
+#error-box {
+    color: red;
+    background-color: #ffebee;
+    border: 1px solid red;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    display: none;
+    font-size: 14px;
+}

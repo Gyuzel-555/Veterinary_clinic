@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="stile.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ветклиника "Добрый Ветеринар"</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <img src="logotip.jpg" alt="Логотип">
+            <div class="logo">Ветклиника "Добрый Ветеринар"</div>
+        </div>
+    </header>
+
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Здоровье вашего питомца — наша главная забота</h1>
+            <p>Современная ветеринарная клиника с опытными врачами. Мы любим животных и сделаем всё для их скорейшего выздоровления.</p>
+        </div>
+        <div class="hero-image">
+            <img src="gl_foto.jpg"alt="Главное фото">
+        </div>
+    </div>
+
+    <div class="gallery">
+        <div class="photo-box">
+            <img src="1foto.jpg" alt="Фото 1">
+        </div>
+        <div class="photo-box">
+            <img src="2foto.jpg" alt="Фото 2">
+        </div>
+        <div class="photo-box">
+            <img src="3foto.jpg" alt="Фото 3">
+        </div>
+    </div>
+
+    <div class="form-container">
+        <h1>Запись питомца к врачу</h1>
+        <div id="error-box"></div>
+        <form id="vetForm" onsubmit="return validateForm(event)">
+            <div class="form-group">
+                <label for="petName">Имя питомца:</label>
+                <input type="text" id="petName" placeholder="Пример: Мухтар">
+            </div>
+            <div class="form-group">
+                <label for="petAge">Возраст питомца (лет):</label>
+                <input type="number" id="petAge" placeholder="Пример: 5" min="0" max="50">
+            </div>
+            <div class="form-group">
+                <label for="ownerName">Ваше имя (владельца):</label>
+                <input type="text" id="ownerName" placeholder="Пример: Иван Иванов">
+            </div>
+            <div class="form-group">
+                <label for="petType">Тип питомца:</label>
+                <select id="petType">
+                    <option value="">   Выберите тип   </option>
+                    <option value="Кошка">Кошка</option>
+                    <option value="Собака">Собака</option>
+                    <option value="Попугай">Попугай</option>
+                    <option value="Грызун">Грызун (хомяк, кролик и т.д.)</option>
+                    <option value="Рептилия">Рептилия</option>
+                    <option value="Другое">Другое</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="disease">Описание болезни (симптомы):</label>
+                <textarea id="disease" placeholder="Пример: отказывается от еды, вялый, кашель..."></textarea>
+            </div>
+            <div class="form-group">
+                <label for="phone">Номер телефона:</label>
+                <input type="tel" id="phone" placeholder="Пример: +7 (987) 123-46-58">
+            </div>
+            <button type="submit">Записаться на прием</button>
+        </form>
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>
